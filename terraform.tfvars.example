@@ -1,0 +1,9 @@
+aws_region     = "us-east-1"
+gcp_project_id = "ambient-isotope-466812-a6"
+
+target_service_accounts = {
+  app1 = "venkat-test"
+  #etl  = "etl-sa"
+}
+
+rotation_days = 30
