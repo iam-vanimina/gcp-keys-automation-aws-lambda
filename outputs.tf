@@ -13,3 +13,7 @@ output "rotator_service_account" {
 output "wif_provider" {
   value = google_iam_workload_identity_pool_provider.aws.name
 }
+
+output "alerts_topic_arn" {
+  value = aws_sns_topic.alerts.arn
+}

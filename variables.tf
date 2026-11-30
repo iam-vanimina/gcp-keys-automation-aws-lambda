@@ -50,3 +50,15 @@ variable "log_retention_days" {
   type    = number
   default = 30
 }
+
+variable "alert_emails" {
+  type        = list(string)
+  default     = []
+  description = "Email addresses subscribed to rotation alerts (each must confirm the SNS subscription)."
+}
+
+variable "notify_on_success" {
+  type        = bool
+  default     = false
+  description = "Also send a notification when a rotation succeeds."
+}
